@@ -5,21 +5,7 @@ I build practical, scalable AI solutions — from RAG analytics to local LLM far
 
 ### 🛠️ Languages and Tools
 
-**Core Languages & AI**  
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-
-**Orchestration & Automation**  
-![n8n](https://img.shields.io/badge/n8n-4D4D4D?style=for-the-badge&logo=n8n&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
-**LLM & AI**  
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-**Environment & Tools**  
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=python,js,docker,ubuntu,git,github,ai,workers&perline=8)](https://skillicons.dev)
 
 My approach is **Clean Architecture in AI**:
 - 🤖 Automation with **n8n**, **REST API (Python)**, **MCP**
