@@ -5,7 +5,7 @@ I build practical, scalable AI solutions — from RAG analytics to local LLM far
 
 ### 🛠️ Languages and Tools
 
-[![My Skills](https://skillicons.dev/icons?i=python,js,docker,ubuntu,git,github,ai,workers&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,js,docker,ubuntu,git,github,ai&perline=8)](https://skillicons.dev)
 
 My approach is **Clean Architecture in AI**:
 - 🤖 Automation with **n8n**, **REST API (Python)**, **MCP**
